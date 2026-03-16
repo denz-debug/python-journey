@@ -1,0 +1,80 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    background:#0e4a78;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* MAIN CARD */
+
+.container{
+    width:900px;
+    background:white;
+    border-radius:20px;
+    padding:30px;
+}
+
+/* HEADER */
+
+.header{
+    background:linear-gradient(135deg,#ff7fb0,#ff4f8b);
+    padding:20px;
+    border-radius:15px;
+    color:white;
+    margin-bottom:20px;
+}
+
+/* FORM */
+
+form input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+/* BUTTON */
+
+button{
+    background:#5ea6cf;
+    border:none;
+    padding:10px 20px;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* TABLE */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#5ea6cf;
+    color:white;
+    padding:10px;
+}
+
+td{
+    padding:10px;
+    border-bottom:1px solid #ddd;
+}
+
+/* ACTION BUTTONS */
+
+.action a{
+    margin-right:10px;
+    text-decoration:none;
+    color:#ff4f8b;
+}
